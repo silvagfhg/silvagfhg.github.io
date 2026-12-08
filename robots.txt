@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://silvagfhg.github.io/sitemap.xml
